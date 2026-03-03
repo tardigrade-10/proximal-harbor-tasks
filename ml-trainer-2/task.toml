@@ -1,0 +1,27 @@
+version = "1.0"
+
+[metadata]
+difficulty = "hard"
+category = "machine-learning"
+tags = ["machine-learning", "llm", "sft"]
+author_name = "yash"
+author_email = "unknown"
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 7200.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 8192
+storage_mb = 8192
+gpus = 2
+allow_internet = true
+mcp_servers = []
+
+[verifier.env]
+
+[solution.env]

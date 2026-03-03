@@ -1,0 +1,122 @@
+[
+    {
+      "equation": "Calculate the volume $Z$ of the ancient walls of Uruk: $$Z = l \times w \times h$$ Given length $l = 9000$, width $w = 5$, and height $h = 10$.",
+      "predicted_python": "python -c \"l=9000; w=5; h=10; Z=l*w*h; print(Z)\""
+    },
+    {
+      "equation": "Find the time $Z$ taken for a Mesopotamian caravan to travel to the Cedar Forest: $$Z = \\frac{d}{v}$$ Given distance $d = 1500$ and average velocity $v = 15$.",
+      "predicted_python": "python -c \"d=1500; v=15; Z=d/v; print(Z)\""
+    },
+    {
+      "equation": "Calculate the projectile range $Z$ of an arrow fired from an 11th-century Rajput fort wall: $$Z = \\frac{v^2 \\sin(2\\theta)}{g}$$ Given velocity $v = 45$, angle $\\theta = 0.785$ rad, and $g = 9.8$.",
+      "predicted_python": "python -c \"import math; v=45; theta=0.785; g=9.8; Z=((v**2)*math.sin(2*theta))/g; print(Z)\""
+    },
+    {
+      "equation": "Find the compressive stress $Z$ exerted by a heavy stone temple dome: $$Z = \\frac{mg}{A}$$ Given mass $m = 50000$, gravity $g = 9.8$, and base area $A = 12$.",
+      "predicted_python": "python -c \"m=50000; g=9.8; A=12; Z=(m*g)/A; print(Z)\""
+    },
+    {
+      "equation": "Calculate the water capacity $Z$ of a cylindrical desert stepwell: $$Z = \\pi r^2 h$$ Given radius $r = 10$ and depth $h = 25$.",
+      "predicted_python": "python -c \"import math; r=10; h=25; Z=math.pi*(r**2)*h; print(Z)\""
+    },
+    {
+      "equation": "Find the total material cost $Z$ for laying a 19th-century colonial railway line: $$Z = L \\times C$$ Given length $L = 1200$ and cost per unit $C = 450$.",
+      "predicted_python": "python -c \"L=1200; C=450; Z=L*C; print(Z)\""
+    },
+    {
+      "equation": "Calculate the accumulated land tax $Z$ over a decade using compound interest: $$Z = P(1+r)^t$$ Given principal $P = 1000$, rate $r = 0.08$, and time $t = 10$.",
+      "predicted_python": "python -c \"P=1000; r=0.08; t=10; Z=P*(1+r)**t; print(Z)\""
+    },
+    {
+      "equation": "Find the probability $Z$ of a threat simulation occurring in a lucid dream: $$Z = P(A) \\times P(B|A)$$ Given dream probability $P(A) = 0.4$ and conditional threat probability $P(B|A) = 0.7$.",
+      "predicted_python": "python -c \"Pa=0.4; Pba=0.7; Z=Pa*Pba; print(Z)\""
+    },
+    {
+      "equation": "Calculate the lucid dream duration index $Z$: $$Z = \\frac{t_{lucid}}{t_{rem}} \\times 100$$ Given lucid time $t_{lucid} = 15$ and total REM time $t_{rem} = 90$.",
+      "predicted_python": "python -c \"t_lucid=15; t_rem=90; Z=(t_lucid/t_rem)*100; print(Z)\""
+    },
+    {
+      "equation": "Find the angular acceleration $Z$ of a drone camera filming an action sequence: $$Z = \\frac{\\omega_f - \\omega_i}{t}$$ Given final angular velocity $\\omega_f = 10$, initial $\\omega_i = 2$, and time $t = 4$.",
+      "predicted_python": "python -c \"wf=10; wi=2; t=4; Z=(wf-wi)/t; print(Z)\""
+    },
+    {
+      "equation": "Calculate the time $Z$ to reach terminal velocity during a freefall stunt: $$Z = \\frac{v_t}{g}$$ Given terminal velocity $v_t = 53$ and $g = 9.8$.",
+      "predicted_python": "python -c \"vt=53; g=9.8; Z=vt/g; print(Z)\""
+    },
+    {
+      "equation": "Find the total resistance $Z$ of three resistors in series: $$Z = R_1 + R_2 + R_3$$ Given $R_1 = 5, R_2 = 10, R_3 = 15$.",
+      "predicted_python": "python -c \"R1=5; R2=10; R3=15; Z=R1+R2+R3; print(Z)\""
+    },
+    {
+      "equation": "Calculate the photon energy $Z$ from its frequency: $$Z = hf$$ Given Planck's constant $h = 6.626e-34$ and frequency $f = 5e14$.",
+      "predicted_python": "python -c \"h=6.626e-34; f=5e14; Z=h*f; print(Z)\""
+    },
+    {
+      "equation": "Find the relativistic length contraction $Z$: $$Z = L_0 \\sqrt{1 - \\frac{v^2}{c^2}}$$ Given proper length $L_0 = 100$, velocity $v = 1.5e8$, and speed of light $c = 3e8$.",
+      "predicted_python": "python -c \"import math; L0=100; v=1.5e8; c=3e8; Z=L0*math.sqrt(1 - (v**2)/(c**2)); print(Z)\""
+    },
+    {
+      "equation": "Calculate the number of moles $Z$ using the Ideal Gas Law: $$Z = \\frac{PV}{RT}$$ Given pressure $P = 101325$, volume $V = 0.05$, $R = 8.314$, and temperature $T = 300$.",
+      "predicted_python": "python -c \"P=101325; V=0.05; R=8.314; T=300; Z=(P*V)/(R*T); print(Z)\""
+    },
+    {
+      "equation": "Find the magnetic flux linkage $Z$ in a coil: $$Z = N B A \\cos(\\theta)$$ Given turns $N = 100$, field $B = 0.5$, area $A = 0.02$, and angle $\\theta = 0$.",
+      "predicted_python": "python -c \"import math; N=100; B=0.5; A=0.02; theta=0; Z=N*B*A*math.cos(theta); print(Z)\""
+    },
+    {
+      "equation": "Calculate the torque $Z$ produced by an electric motor: $$Z = \\frac{P}{\\omega}$$ Given power $P = 5000$ and angular velocity $\\omega = 150$.",
+      "predicted_python": "python -c \"P=5000; w=150; Z=P/w; print(Z)\""
+    },
+    {
+      "equation": "Find the remaining mass $Z$ of an isotope using half-life intervals: $$Z = M_0 (0.5)^{t/h}$$ Given initial mass $M_0 = 200$, elapsed time $t = 15$, and half-life $h = 5$.",
+      "predicted_python": "python -c \"M0=200; t=15; h=5; Z=M0*(0.5**(t/h)); print(Z)\""
+    },
+    {
+      "equation": "Calculate the total surface area $Z$ of a solid cylinder: $$Z = 2\\pi r (r + h)$$ Given radius $r = 3$ and height $h = 10$.",
+      "predicted_python": "python -c \"import math; r=3; h=10; Z=2*math.pi*r*(r+h); print(Z)\""
+    },
+    {
+      "equation": "Find the Doppler shifted frequency $Z$ for a source moving away: $$Z = f \\left( \\frac{v}{v + v_s} \\right)$$ Given source frequency $f = 400$, sound speed $v = 343$, and source speed $v_s = 20$.",
+      "predicted_python": "python -c \"f=400; v=343; vs=20; Z=f*(v/(v+vs)); print(Z)\""
+    },
+    {
+      "equation": "Calculate the number of permutations $Z$ ($n$ permute $k$): $$Z = \\frac{n!}{(n-k)!}$$ Given $n = 8$ and $k = 3$.",
+      "predicted_python": "python -c \"import math; n=8; k=3; Z=math.factorial(n)/math.factorial(n-k); print(Z)\""
+    },
+    {
+      "equation": "Find the volume $Z$ of a spherical cap: $$Z = \\frac{1}{3}\\pi h^2 (3R - h)$$ Given cap height $h = 2$ and sphere radius $R = 5$.",
+      "predicted_python": "python -c \"import math; h=2; R=5; Z=(1/3)*math.pi*(h**2)*(3*R - h); print(Z)\""
+    },
+    {
+      "equation": "Calculate the velocity $Z$ of a wave on a stretched string: $$Z = \\sqrt{\\frac{T}{\\mu}}$$ Given tension $T = 150$ and linear mass density $\\mu = 0.05$.",
+      "predicted_python": "python -c \"import math; T=150; mu=0.05; Z=math.sqrt(T/mu); print(Z)\""
+    },
+    {
+      "equation": "Find the Euclidean distance $Z$ between two points in 2D space: $$Z = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$$ Given $(x_1, y_1) = (1, 2)$ and $(x_2, y_2) = (4, 6)$.",
+      "predicted_python": "python -c \"import math; x1=1; y1=2; x2=4; y2=6; Z=math.sqrt((x2-x1)**2 + (y2-y1)**2); print(Z)\""
+    },
+    {
+      "equation": "Calculate the Shannon entropy $Z$ for a uniform distribution of $N$ states: $$Z = \\log_2(N)$$ Given $N = 32$.",
+      "predicted_python": "python -c \"import math; N=32; Z=math.log2(N); print(Z)\""
+    },
+    {
+      "equation": "Find the ideal mechanical advantage $Z$ of a pulley system: $$Z = \\frac{d_{in}}{d_{out}}$$ Given input string pulled $d_{in} = 10$ and load lifted $d_{out} = 2$.",
+      "predicted_python": "python -c \"d_in=10; d_out=2; Z=d_in/d_out; print(Z)\""
+    },
+    {
+      "equation": "Calculate the stopping distance $Z$ of a vehicle: $$Z = \\frac{v^2}{2 \\mu g}$$ Given velocity $v = 20$, friction coefficient $\\mu = 0.7$, and $g = 9.8$.",
+      "predicted_python": "python -c \"v=20; mu=0.7; g=9.8; Z=(v**2)/(2*mu*g); print(Z)\""
+    },
+    {
+      "equation": "Find the sum $Z$ of an infinite geometric series: $$Z = \\frac{a}{1 - r}$$ Given first term $a = 5$ and common ratio $r = 0.5$.",
+      "predicted_python": "python -c \"a=5; r=0.5; Z=a/(1-r); print(Z)\""
+    },
+    {
+      "equation": "Calculate the electric field $Z$ of a point charge: $$Z = \\frac{k q}{r^2}$$ Given Coulomb's constant $k = 8.99e9$, charge $q = 2e-6$, and distance $r = 0.1$.",
+      "predicted_python": "python -c \"k=8.99e9; q=2e-6; r=0.1; Z=(k*q)/(r**2); print(Z)\""
+    },
+    {
+      "equation": "Find the resonant frequency $Z$ of an LC circuit: $$Z = \\frac{1}{2\\pi\\sqrt{LC}}$$ Given inductance $L = 0.1$ and capacitance $C = 1e-5$.",
+      "predicted_python": "python -c \"import math; L=0.1; C=1e-5; Z=1/(2*math.pi*math.sqrt(L*C)); print(Z)\""
+    }
+  ]
